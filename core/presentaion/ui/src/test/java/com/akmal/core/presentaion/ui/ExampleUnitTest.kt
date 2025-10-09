@@ -1,4 +1,4 @@
-package com.akmal.core.presentaion.ui
+package com.akmal.core.presentation.ui
 
 import org.junit.Test
 

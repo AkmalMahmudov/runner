@@ -1,4 +1,4 @@
-package com.akmal.core.presentaion.designsystem
+package com.akmal.core.presentation.designsystem
 
 import org.junit.Test
 
